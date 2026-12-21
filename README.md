@@ -24,15 +24,15 @@
 <br/>
 
 <p align="center">
-  <img src="./walking_robot.gif" width="100" alt="Walking robot"/>
-</p>
-
-<p align="center">
-  <i>Building beyond the prompt. Engineering what comes next.</i>
+  <img src="./robot_runner.gif" width="100%" alt="Robot running across the screen"/>
 </p>
 
 <br/>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=KRISHNAKANTH2003&style=flat&color=grey&label=PROFILE+VIEWS" alt="Profile Views"/>
+<h3 align="center">
+  <samp>✦ Beyond the ordinary. Into the unknown. ✦</samp>
+</h3>
+
+<p align="center">
+  <i>“Somewhere between curiosity and creation, extraordinary things happen.”</i>
 </p>
